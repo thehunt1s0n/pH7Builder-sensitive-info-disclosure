@@ -9,6 +9,10 @@ An email reporting this vulnerability was sent to the ph7Builder developers on N
 
 However, I have not received any response or acknowledgment of my vulnerability report.
 
+Proof:
+
+![Evidence](evidence/image2.png)
+
 ## Walkthrough
 
 The script "email_enum.py" steals members’ private emails through the site’s public search box. That search secretly checks the hidden email field: if any email contains your typed text the page loads normally (200), but if none match it bounces you away (302)
